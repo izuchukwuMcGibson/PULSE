@@ -1,0 +1,90 @@
+{
+ "thresholds": {
+  "icu_occupancy_pct": 85.0,
+  "ed_4hr_pct": 60.0,
+  "elective_wait_weeks": 18.0
+ },
+ "rating_bands": [
+  [
+   90,
+   "AAA"
+  ],
+  [
+   80,
+   "AA"
+  ],
+  [
+   65,
+   "A"
+  ],
+  [
+   50,
+   "BBB"
+  ],
+  [
+   35,
+   "BB"
+  ],
+  [
+   20,
+   "B"
+  ],
+  [
+   10,
+   "CCC"
+  ],
+  [
+   0,
+   "D"
+  ]
+ ],
+ "whatif": {
+  "ed_4hr_pct": {
+   "coef": {
+    "burnout_index": 0.054760566638165094,
+    "vacancy_rate_pct": -0.044012070034453926,
+    "doctors_per_1000": 0.6383133715001331,
+    "nurses_per_1000": 0.37622999409222513
+   },
+   "r2_within": 0.009817982482899557
+  },
+  "elective_wait_weeks": {
+   "coef": {
+    "burnout_index": 0.027482138822019886,
+    "vacancy_rate_pct": 0.06874469456932682,
+    "doctors_per_1000": -0.2828033688266412,
+    "nurses_per_1000": -0.49032390788499847
+   },
+   "r2_within": 0.013484996673907013
+  },
+  "icu_occupancy_pct": {
+   "coef": {
+    "burnout_index": -0.025265303499218156,
+    "vacancy_rate_pct": 0.02154594641746924,
+    "doctors_per_1000": 0.45753390579930997,
+    "nurses_per_1000": -0.03515042935805962
+   },
+   "r2_within": 0.0008321219354701093
+  }
+ },
+ "score_weights": {
+  "shock": 0.3,
+  "recovery": 0.3,
+  "efficiency": 0.4
+ },
+ "efficiency_model": {
+  "inputs": [
+   "log_spend",
+   "doctors_per_1000",
+   "nurses_per_1000",
+   "beds_per_1000"
+  ],
+  "coef": [
+   0.04860830075839402,
+   -0.10362975692253006,
+   0.0557659181432692,
+   -0.022747615975055663
+  ],
+  "intercept": -0.4952883810386551
+ }
+}
