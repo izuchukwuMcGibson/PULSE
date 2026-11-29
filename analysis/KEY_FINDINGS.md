@@ -5,7 +5,7 @@
 - **Only 34 of 212 regions (16%) would pass** if COVID hit again starting from 2024. 100 would fail, 78 are at risk.
 - **ER is the weakest line**: 130 regions would fall below 60% of ER patients seen within 4 hours.
 - **Example twin**: USA-R09 (BBB) → twin **CAN-R06** (AA): better results while spending **$5,994 less per person**, worth **~$269B a year** at the twin's spending (estimate).
-- With their twin's shock resilience, **35 regions improve** their crash result. **57 still fail**, because their 2024 baseline is the problem.
+- With their twin's shock resilience, **43 regions improve** their crash result (17 AT RISK → PASS, 18 FAIL → AT RISK, 8 FAIL → PASS). **57 still fail**, because their 2024 baseline is the problem.
 
 ## Brief analysis areas
 1. **Pandemic shock**: ICU 72.3% → 81.8% (pre → acute), fully back to 72.2%. Rise ranged from +0.5 pts (Australia) to +19.9 (Egypt). **ER 4-hour hit bottom after the acute phase**: 64.6% in 2022 Q3 vs 81.2% in 2019, still 72.2% in 2024 Q4. Respiratory illness peaked 2021 Q1 (11.2% vs 8.9%), back to normal by 2023 Q1.

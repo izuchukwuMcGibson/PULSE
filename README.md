@@ -34,7 +34,8 @@ Returns paginated map/ranking data. Supported query parameters:
 - `country` — exact country name
 - `rating` — for example `AAA`, `BBB`, or `D`
 - `crash_result` — `PASS`, `AT RISK`, or `FAIL`
-- `sort=pulse_score` — sort by score instead of system ID
+- `sort=pulse_score` — sort by score instead of system ID (best first by default)
+- `order` — `asc` or `desc` to override the sort direction
 
 Example: `GET /api/regions?country=United%20Kingdom&sort=pulse_score`
 
